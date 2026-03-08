@@ -1,8 +1,12 @@
 # Gratonite iOS
 
+[![Project](https://img.shields.io/badge/project-Gratonite-6d28d9)](https://github.com/CoodayeA/Gratonite)
+[![Platform](https://img.shields.io/badge/platform-iOS-111827)](https://github.com/Gratonite-Labs/ios)
+[![Docs](https://img.shields.io/badge/source%20of%20truth-main%20repo-2563eb)](https://github.com/CoodayeA/Gratonite)
+
 iOS-focused repository for Gratonite mobile work.
 
-This repo exists for platform-specific iOS work around the broader Gratonite mobile app.
+This repo exists for platform-specific iOS work around the broader Gratonite mobile app. `ios` is intended to stay separate as its own public surface for iOS-specific work.
 
 ## Canonical Source Of Truth
 
