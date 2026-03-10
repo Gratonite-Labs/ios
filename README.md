@@ -1,33 +1,40 @@
 # Gratonite iOS
 
 [![Project](https://img.shields.io/badge/project-Gratonite-6d28d9)](https://github.com/CoodayeA/Gratonite)
-[![Platform](https://img.shields.io/badge/platform-iOS-111827)](https://github.com/Gratonite-Labs/ios)
-[![Docs](https://img.shields.io/badge/source%20of%20truth-main%20repo-2563eb)](https://github.com/CoodayeA/Gratonite)
+[![License](https://img.shields.io/badge/license-AGPLv3-blue)](https://github.com/CoodayeA/Gratonite/blob/main/LICENSE)
+[![Source of Truth](https://img.shields.io/badge/source%20of%20truth-monorepo-2563eb)](https://github.com/CoodayeA/Gratonite)
 
-iOS-focused repository for Gratonite mobile work.
+iOS-focused mobile work for [Gratonite](https://github.com/CoodayeA/Gratonite).
 
-This repo exists for platform-specific iOS work around the broader Gratonite mobile app. `ios` is intended to stay separate as its own public surface for iOS-specific work.
+## About
 
-## Canonical Source Of Truth
+This pointer repo represents the iOS side of Gratonite's mobile app. The mobile app is built with Expo and React Native, with source code in `apps/mobile/` in the main monorepo.
 
-The most current mobile implementation and documentation live in:
-
-- [CoodayeA/Gratonite](https://github.com/CoodayeA/Gratonite)
-- Canonical mobile path: `apps/mobile`
-
-Use the main `Gratonite` repo as the source of truth for current behavior and documentation.
+All active development happens in the **[main monorepo](https://github.com/CoodayeA/Gratonite)**.
 
 ## Scope
 
-- iOS-oriented mobile work
-- Expo / React Native app configuration relevant to iOS
-- Native iOS project files when needed
+- iOS-specific configuration and native modules
+- App Store metadata and release assets
+- iOS build and signing workflows
+- Expo / React Native iOS project files
 
-## Related Repositories
+## Canonical Path
 
-- [Gratonite-Labs/mobile](https://github.com/Gratonite-Labs/mobile)
-- [Gratonite-Labs/android](https://github.com/Gratonite-Labs/android)
+`apps/mobile/` in [CoodayeA/Gratonite](https://github.com/CoodayeA/Gratonite)
 
-## Notes
+## Related Repos
 
-This repo is part of the broader Gratonite mobile effort and should be understood in that context.
+| Repo | Description |
+|------|-------------|
+| [CoodayeA/Gratonite](https://github.com/CoodayeA/Gratonite) | Main monorepo (source of truth) |
+| [Gratonite-Labs/mobile](https://github.com/Gratonite-Labs/mobile) | Mobile app (cross-platform) |
+| [Gratonite-Labs/android](https://github.com/Gratonite-Labs/android) | Android-specific work |
+
+## Contributing
+
+See [CONTRIBUTING.md](https://github.com/CoodayeA/Gratonite/blob/main/CONTRIBUTING.md) in the main repo.
+
+## License
+
+[AGPLv3](https://github.com/CoodayeA/Gratonite/blob/main/LICENSE)
